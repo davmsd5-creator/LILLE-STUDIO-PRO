@@ -1,17 +1,18 @@
 # LILLE STUDIO PRO
 
-Un premier prototype de station audio numérique (DAW) accessible depuis le navigateur, conçu pour démarrer la création musicale sans installation. L’interface est originale et le projet n’est affilié à aucun autre logiciel audio.
+LILLE STUDIO PRO est un prototype de studio audio multipiste qui fonctionne dans le navigateur. Cette première étape se concentre volontairement sur **l’audio** : la création et l’édition MIDI ne sont pas incluses pour le moment.
 
-## Lancer l’application
+## Démarrer
 
-Ouvrez `index.html` dans un navigateur moderne. Aucun outil de compilation ni dépendance externe n’est nécessaire. L’audio utilise l’API Web Audio du navigateur.
+Ouvrez `index.html` dans un navigateur moderne, ou publiez le dépôt avec GitHub Pages. L’import audio et la lecture utilisent les API audio du navigateur. Pour enregistrer au microphone, servez la page en HTTPS ou depuis `localhost`, puis autorisez l’accès au microphone.
 
-## Fonctions du prototype
+## Fonctionnalités actuelles
 
-- Arrangement multipiste avec pistes instrumentales, MIDI et audio.
-- Clips MIDI de démonstration et lecture synthétisée dans le navigateur.
-- Import de fichiers audio pris en charge par le navigateur.
-- Contrôles de transport, tempo, métronomе, curseur, zoom, volume, mute et solo.
-- Export de la structure du projet au format JSON.
+- Créer et gérer des pistes audio, régler leur volume, les mettre en sourdine ou en solo.
+- Importer des fichiers audio décodables par le navigateur et afficher leur forme d’onde.
+- Enregistrer une prise au microphone et l’ajouter à une piste.
+- Placer le curseur, déplacer les clips, ajuster leur début et leur fin avec les poignées, et supprimer des clips.
+- Lecture multipiste synchronisée au tempo, avec métronome et zoom de l’arrangement.
+- Sauvegarde automatique locale dans le navigateur et export du mix en WAV.
 
-Le projet est un prototype de départ, et non un remplacement complet d’une station professionnelle. Les projets et fichiers audio ne sont pas encore restaurés automatiquement après rechargement. L’enregistrement microphone, l’édition MIDI détaillée, les effets, l’automation, les plugins et l’export audio final restent à développer.
+Les données sont enregistrées sur l’appareil et dans le navigateur utilisés. Ce prototype n’est pas encore une station professionnelle complète : pas de MIDI, d’effets, de plugins VST, d’automation, de synchronisation externe ni de prise en charge garantie de tous les formats audio. Gardez une copie de vos fichiers sources.
